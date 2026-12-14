@@ -8,7 +8,7 @@
 
 把 [Code Review Rules 模板](../templates/code-review-rules.md) 合入各库适用的 `AGENTS.md`，已有规则按最小差异合并。评审意见用中文，保留 API/类名；按各库公开入口、`docs/功能与平台差异.md` 和测试追查受影响调用链。专项全库检查仍用[组件评审技能](../skills/gycrosskit-component-review/SKILL.md)，自动 PR 评审不等于全库或全平台验收。
 
-只评审，不自动修复、不自动合并。修复需要独立任务授权，合并仍遵守[Git Flow 与提交规范](GitFlow与提交规范.md)及原 CI/分支保护。Codex 的无问题提示仅代表该次审查结果。
+自动评审只报告本次差异引入且证据明确的 P0/P1，不自动修复或合并。专项审查按用户范围报告既有缺陷、重复逻辑和精简建议，区分阻塞与非阻塞项。修复须有用户授权，合并仍遵守[Git Flow 与提交规范](GitFlow与提交规范.md)及原 CI/分支保护。Codex 的无问题提示仅代表该次审查结果。
 
 ## 中文状态
 
